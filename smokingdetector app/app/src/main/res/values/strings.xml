@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmokingDetector</string>
+
+    <!-- MainActivity 문자열들 -->
+    <string name="smoking_count_format">오늘의 흡연: %d회</string>
+    <string name="sample_count_format">%d / %d 샘플</string>
+    <string name="detection_active">실시간 감지 중</string>
+    <string name="smoking_detected">흡연 감지!</string>
+    <string name="log_title">--- 오늘의 감지 기록 ---</string>
+    <string name="no_logs">아직 기록된 로그가 없습니다.</string>
+    <string name="permission_warning">알림 권한이 없어 백그라운드 작업이 제한될 수 있습니다.</string>
+    <string name="waiting">대기 중</string>
+    <string name="log_placeholder">로그가 여기에 표시됩니다</string>
+    <string name="increment_button">+</string>
+    <string name="decrement_button">-</string>
+</resources>

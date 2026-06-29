@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <capabilities>
+        <capability name="sensor_data_sender" />
+        <capability name="heart_rate_monitor" />
+    </capabilities>
+</resources>

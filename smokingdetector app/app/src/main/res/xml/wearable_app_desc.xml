@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <wear-app package="com.yourdomain.smokingdetector">
+        <name>SmokingDetector</name>
+        <capabilities>
+            <capability name="sensor_data_receiver" />
+            <capability name="smoking_detection" />
+        </capabilities>
+    </wear-app>
+    <string-array name="android_wear_capabilities">
+        <item>sensor_data_receiver</item>
+    </string-array>
+</resources>
